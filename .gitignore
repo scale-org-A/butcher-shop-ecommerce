@@ -1,0 +1,10 @@
+# Variables de entorno con credenciales reales
+.env
+
+# Java / Maven
+tienda-online-java/target/
+*.class
+
+# Sistema
+.DS_Store
+Thumbs.db
